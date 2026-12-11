@@ -3,7 +3,7 @@ import express, { NextFunction, Request, Response } from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI, ThinkingLevel } from '@google/genai';
-import { sanitizeAiTypography } from './src/utils/aiTextSanitizer';
+import { sanitizeAiTypography } from './src/utils/aiTextSanitizer.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
